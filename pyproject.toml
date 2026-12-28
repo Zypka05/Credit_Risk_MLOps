@@ -1,0 +1,7 @@
+[project]
+description = "Credit risk machine learning project"
+readme = "README.md"
+name = "credit-risk-mlops"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
